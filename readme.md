@@ -40,4 +40,4 @@ This project will be continuously improved with new features, better performance
 
 ## 👨‍💻 Author
 
-**Shivin Kumar Gupta**
+**Shivin Kumar Gupta 1**
